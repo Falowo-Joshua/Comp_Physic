@@ -1,0 +1,14 @@
+# Compiled binaries
+mandf
+mandc
+*.o
+*.mod
+
+# Output data
+mand.dat
+
+#Python cache
+__pycache__/
+*.pyc
+
+
